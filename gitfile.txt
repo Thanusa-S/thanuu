@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-it's time to learn
-=======
-Thanu lingam
->>>>>>> cf6570f57a362d12fd77607bb4bb9a6ec107f46a
+hiii
+
+
 
