@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muffins</title>
+    <style>
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+   body{
+    overflow-x: hidden;
+    height: 1100px;
+   }
+
+    a{
+        text-decoration: none;
+        color: black;
+
+        
+    }
+    .page{
+        display:flex;
+        align-items: center;
+        gap: 200px;
+        position: relative;
+        left: -100px;
+    }
+    .main{
+        position: relative;
+        top: -400px;
+        left:700px ;
+        font-size: 20px;
+    }
+    .image img{
+        transition: 0.4 ease-in-out;
+    }
+    .image img:hover{
+        transform: scale(1.2);
+    }
+    .btn{
+        position: relative;
+        top: -300px;
+        left: 700px;
+    }
+    .btn input{
+        width: 70px;
+        height: 70px;
+        background-color: rgb(187, 184, 184);
+        border: none;
+        text-align: center;
+        opacity: 0.8;
+    }
+    .btn button{
+        width: 200px;
+        height: 60px;
+        font-size: 20px;
+        background-color: rgb(114, 113, 113);
+        border: none;
+        margin-left: 20px;
+        color: white;
+    }
+    footer{
+        background-color:#392d2f ;
+        position: relative;
+        top: -205px;
+        color: white;
+    }
+    .menu a{
+  color: white;
+    }
+    .menu{
+        max-height: 100px;
+    }
+    </style>
+</head>
+<body>
+
+    <div class="page">
+        <div style="margin-left:200px;"><img src="https://thetaverncoffee.com/wp-content/uploads/2025/05/brownlogo.png" width="110px" height="110px"></div>
+        <a href="cafe web page.html"  style="font-size: 13px;position: relative;left: -20px;">HOME</a>
+        <a href="cafe full menu.html"  style="font-size: 13px;position: relative;left: -30px;">FULL MENU</a>
+        <a href="#"  style="font-size: 13px;position: relative;left: -30px;">DESERTS</a>
+        <a href="#"  style="font-size: 13px;position: relative;left: -30px;">ONLINE ORDER</a>
+    </div><br><br>
+    <img src="image/WhatsApp Image 2026-06-24 at 10.47.29 AM.jpeg" width="100%" height="20px">
+    <div class="image">
+    <p style="position: relative;left: 100px;top: 70px;opacity: 0.8;"><a href="#">Home/</a>
+        <a href="#">Baked Goods/</a>Muffins</p>
+        <img src="https://thetaverncoffee.com/wp-content/uploads/2025/05/original-8-600x600.png" width="500px" height="500px" style="position: relative;top: 70px;left: 100px;"></div>
+    <div class="main">
+      
+        <h1 style="color: rgb(80, 26, 26);">Muffins</h1><br>
+        <p style="max-width: 600px;opacity: 0.8;"><b style="color: rgb(80, 26, 26);">Moist, fluffy, and baked fresh daily. </b>Whether it’s blueberry, banana nut, or a surprise flavor of the day, our muffins are the perfect grab-and-go treat to sweeten your morning or afternoon coffee break.</p><br><br>
+        <p><b style="color: rgb(80, 26, 26);">Additional information</b></p><br>
+        <hr style="opacity: 0.3; max-width: 400px;"><br>
+        <p><b style="color: rgb(80, 26, 26);">Attribute</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i style="opacity: 0.8;">hoho cakes, honey cake, strawberry muffin</i></p><br>
+        <hr style="opacity: 0.3; max-width: 400px;"><br>
+       <p><b style="color: rgb(80, 26, 26);">Attribute</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<select id="dropdown" style="width: 350px;">
+            <option value="">Choose an option</option>
+            <option>Honey Cake</option>
+            <option>strawberry Muffins</option>
+        </select></p>
+    </div>
+    <div class="btn">
+          <input type="number" id="select" value="1" >
+          <button >Add to Cart +</button>
+    </div>
+    <img src="https://thetaverncoffee.com/wp-content/uploads/2025/05/bean_border-1.png" width="100%" height="200px" style="position: relative;top: -200px;">
+    <footer>
+        <img src="https://thetaverncoffee.com/wp-content/uploads/2025/05/whitelogo.png" width="170px" height="200px" style="position: relative; left: 100px;"> 
+        <p style="color: white;position: relative;top: -150px;left: 300px;font-size: 15px;">The Tavern Coffee House<br><br><a href="https://www.google.com/maps/place/12302+Buckeye+Rd,+Cleveland,+OH+44120,+USA/@41.480146,-81.5970572,17z/data=!3m1!4b1!4m6!3m5!1s0x8830fc9b912126c1:0xe5613f428ac5c2a5!8m2!3d41.480146!4d-81.5970572!16s%2Fg%2F11cncpnnx0?entry=ttu&g_ep=EgoyMDI2MDYyMS4wIKXMDSoASAFQAw%3D%3D" style="color: white;"><u>12302 Buckeye Rd
+Cleveland,<br><br> OH 44120
+(216) 291-7620</u></a></p><br><br>
+<p style="position: relative;top: -160px;left: 300px;"><b>Opens Monday- Friday</b><br><br>8am-1pm </p>
+<p style="position: relative;top: -150px;left: 300px;"><a href="https://www.facebook.com/thetaverncoffee" target="_blank" ><img src="image/facebook-logo.png" width="30px" height="30px" style="background-color: white; border-radius: 50%;"></a>&nbsp;&nbsp;
+<a href="https://www.instagram.com/thetaverncoffee/" target="_blank"><img src="image/Screenshot 2026-05-15 114017.png" width="30px" height="30px" style="background-color: white; border-radius: 50%;"></a></p>
+<div class="menu">
+    <ul style="position: relative;top: -365px;left: 600px;list-style-type: none;font-size: 15px;">
+        <li><a href="#">Home</a></li><br>
+        <li><a href="#">Our Story</a></li><br>
+        <li><a href="#">Mission</a></li><br>
+        <li><a href="#">Vission</a></li><br>
+        <li><a href="#">Values</a></li><br>
+        <li><a href="#">Pay it Forward</a></li><br>
+    </ul>
+    <ul style="position: relative;top: -570px;left: 800px;list-style-type: none;font-size: 15px;">
+        <li>Order Online</li><br>
+        <li>Full Menu</li><br>
+        <li>Tavern Merch</li><br>
+        <li>Host an Event</li><br>
+        <li>The Drip</li><br>
+        <li>Donate</li><br>
+    </ul>
+    <p style="max-width: 300px;position: relative;top: -770px;left: 1000px;">Once a neighborhood bar, now a non profit<br><br>coffeehouse, The Tavern is where strong <br><br>coffee fuels stronger careers and the<br><br> strongest community. Join us in transforming<br><br>Buckeye—one cup, one connection at a time.​</p>
+    <p style="font-size: 14px;padding-left: 90px;position: relative;top: -600px;">©2026. The Tavern Coffee House. All Rights Reserved. Any unauthorized duplication of content herein will result in prosecution. The Tavern Coffee House is a 501(c)(3) Public Charity · EIN 84-2004511. All <br>donations are tax-deductible. Privacy Policy | Terms of Use | Refund Policy . Coffee House Website Designed & Developed by Baruch Design & Co.</p>
+</div></footer>
+</body>
+</html>
